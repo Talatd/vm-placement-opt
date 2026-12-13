@@ -1,0 +1,16 @@
+FF: mean excess 6.18%  matches LB in 34% of runs
+FFD: mean excess 4.00%  matches LB in 43% of runs
+BFD: mean excess 4.00%  matches LB in 43% of runs
+SA: mean excess 0.12%  matches LB in 95% of runs
+ILP: mean excess 1.27%  matches LB in 76% of runs
+ILP proven optimal: 80/105
+ILP better than FFD: 42/105
+ablation full: optimal 29/30, median time 0.12s
+ablation no-card: optimal 23/30, median time 6.83s
+ablation no-sym: optimal 27/30, median time 0.08s
+ablation no-link: optimal 27/30, median time 0.05s
+SA vs ILP: better 25, equal 80, worse 0
+SA spread over 3 runs: instances with different PM counts: 2
+uniform: LB reached by ILP 10, SA 30; total PMs FFD 1015, ILP 1001, SA 961, LB 956
+anticorr: LB reached by ILP 35, SA 35; total PMs FFD 1111, ILP 1095, SA 1095, LB 1095
+catalog: LB reached by ILP 35, SA 35; total PMs FFD 315, ILP 301, SA 301, LB 301

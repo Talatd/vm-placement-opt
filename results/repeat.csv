@@ -1,0 +1,31 @@
+class,n,seed,warm,rep,ILP,bound,time,status
+uniform,40,0,True,0,12,12.0,5.146627699999954,Optimal
+uniform,40,0,True,1,12,12.0,5.317892999999458,Optimal
+uniform,40,0,True,2,12,12.0,5.270152999990387,Optimal
+uniform,40,0,False,0,12,12.0,0.12524549999216106,Optimal
+uniform,40,0,False,1,12,12.0,0.11686780001036823,Optimal
+uniform,40,0,False,2,12,12.0,0.11701089999405667,Optimal
+uniform,40,1,True,0,13,13.0,0.1208446999953594,Optimal
+uniform,40,1,True,1,13,13.0,0.11802890000399202,Optimal
+uniform,40,1,True,2,13,13.0,0.11379170000145677,Optimal
+uniform,40,1,False,0,13,13.0,0.13106299999344628,Optimal
+uniform,40,1,False,1,13,13.0,0.12847330000658985,Optimal
+uniform,40,1,False,2,13,13.0,0.12938630000280682,Optimal
+uniform,40,2,True,0,12,12.0,6.2688935000041965,Optimal
+uniform,40,2,True,1,12,12.0,6.466352799994638,Optimal
+uniform,40,2,True,2,12,12.0,6.403754700004356,Optimal
+uniform,40,2,False,0,12,12.0,4.729252599994652,Optimal
+uniform,40,2,False,1,12,12.0,4.5630266000080155,Optimal
+uniform,40,2,False,2,12,12.0,4.634672500003944,Optimal
+uniform,40,3,True,0,13,12.0,60.028394400011166,Time limit reached
+uniform,40,3,True,1,13,12.0,60.025674100004835,Time limit reached
+uniform,40,3,True,2,13,12.0,60.025739499993506,Time limit reached
+uniform,40,3,False,0,12,12.0,10.397329599989462,Optimal
+uniform,40,3,False,1,12,12.0,10.534109400003217,Optimal
+uniform,40,3,False,2,12,12.0,10.453632200005814,Optimal
+uniform,40,4,True,0,14,13.0,60.016459299993585,Time limit reached
+uniform,40,4,True,1,14,13.0,60.023224400007166,Time limit reached
+uniform,40,4,True,2,14,13.0,60.01664200000232,Time limit reached
+uniform,40,4,False,0,13,13.0,52.86652980001236,Optimal
+uniform,40,4,False,1,13,13.0,52.530701800002134,Optimal
+uniform,40,4,False,2,13,13.0,37.76958809999633,Optimal
